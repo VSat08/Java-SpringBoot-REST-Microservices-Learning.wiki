@@ -2,8 +2,6 @@
 
 > 🌱 A community-driven learning initiative for Java, Spring Boot, and Microservices development
 
-
-
 ## 🎯 Our Vision
 
 We're building more than a repository - we're creating a living knowledge base where every contribution tells a learning story. Whether you're taking your first steps in Java or architecting complex microservices, you'll find a home here.
