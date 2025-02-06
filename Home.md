@@ -1,6 +1,8 @@
-# <img src="https://miro.medium.com/v2/resize:fit:1093/1*wyt0vhfNT5oMx4ZWPn0IcQ.png" width="500" align="left">Java SpringBoot REST Microservices Learning
-
+![Springboot](https://miro.medium.com/v2/resize:fit:1093/1*wyt0vhfNT5oMx4ZWPn0IcQ.png)
+# Java SpringBoot REST Microservices Learning Wiki
 > 🌱 A community-driven learning initiative for Java, Spring Boot, and Microservices development
+
+---
 
 ## 🎯 Our Vision
 
